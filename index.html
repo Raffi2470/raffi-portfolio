@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#211b18" />
+  <meta name="theme-color" content="#2C3E50" />
   <meta name="description" content="Raffi Maulana Ghazali — siswa kelas X SMAN 1 Purwakarta yang tertarik pada teknologi, STEM, ekologi, dan energi terbarukan." />
   <title>Raffi Maulana Ghazali — Portofolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,16 +11,16 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --paper: #f2e9df;
-      --paper-2: #e8d8c9;
-      --cream: #fffaf4;
-      --ink: #211b18;
-      --ink-2: #302722;
-      --muted: #8b796d;
-      --terra: #b65e40;
-      --terra-2: #d18a67;
-      --clay: #e5ad8e;
-      --line: rgba(33,27,24,.16);
+      --paper: #ECF0F1;
+      --paper-2: #BDC3C7;
+      --cream: #ECF0F1;
+      --ink: #2C3E50;
+      --ink-2: #34495E;
+      --muted: #7F8C8D;
+      --terra: #34495E;
+      --terra-2: #7F8C8D;
+      --clay: #BDC3C7;
+      --line: rgba(44,62,80,.17);
       --serif: "Playfair Display", Georgia, serif;
       --sans: "DM Sans", Arial, sans-serif;
       --display: "Space Grotesk", Arial, sans-serif;
@@ -38,47 +38,47 @@
     .progress { position: fixed; z-index: 120; top: 0; left: 0; height: 3px; width: 0; background: var(--terra); }
 
     /* Navigation */
-    .site-header { position: fixed; z-index: 110; inset: 0 0 auto; background: rgba(33,27,24,.92); color: var(--cream); border-bottom: 1px solid rgba(255,250,244,.12); backdrop-filter: blur(16px); transition: background .25s, box-shadow .25s; }
-    .site-header.scrolled { background: rgba(33,27,24,.98); box-shadow: 0 10px 35px rgba(0,0,0,.13); }
+    .site-header { position: fixed; z-index: 110; inset: 0 0 auto; background: rgba(44,62,80,.92); color: var(--cream); border-bottom: 1px solid rgba(236,240,241,.12); backdrop-filter: blur(16px); transition: background .25s, box-shadow .25s; }
+    .site-header.scrolled { background: rgba(44,62,80,.98); box-shadow: 0 10px 35px rgba(0,0,0,.13); }
     .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; font: 800 11px var(--display); letter-spacing: .08em; }
     .brand-mark { width: 35px; height: 35px; display: grid; place-items: center; background: var(--terra); color: white; font: 700 11px var(--display); letter-spacing: -.04em; }
     .brand-name { white-space: nowrap; }
     .brand-name b { color: var(--clay); }
     .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.5vw, 34px); }
-    .nav-links a { position: relative; color: rgba(255,250,244,.67); font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; transition: color .2s; }
+    .nav-links a { position: relative; color: rgba(236,240,241,.67); font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; transition: color .2s; }
     .nav-links a::after { content: ""; position: absolute; height: 1px; bottom: -9px; left: 0; right: 100%; background: var(--clay); transition: right .25s; }
     .nav-links a:hover, .nav-links a.active { color: var(--clay); }
     .nav-links a:hover::after, .nav-links a.active::after { right: 0; }
-    .menu-toggle { display: none; border: 1px solid rgba(255,255,255,.25); width: 42px; height: 42px; color: white; background: transparent; cursor: pointer; font-size: 20px; }
+    .menu-toggle { display: none; border: 1px solid rgba(236,240,241,.25); width: 42px; height: 42px; color: white; background: transparent; cursor: pointer; font-size: 20px; }
 
     /* Hero */
     .hero { min-height: 790px; min-height: 100svh; padding: 125px 0 66px; display: flex; align-items: center; position: relative; overflow: hidden; background: var(--ink); color: var(--cream); }
-    .hero::before { content: "RMG"; position: absolute; right: -4vw; top: 14%; color: rgba(255,250,244,.035); font: 800 clamp(220px, 38vw, 560px)/.8 var(--display); letter-spacing: -.13em; pointer-events: none; }
-    .hero::after { content: ""; position: absolute; width: 780px; height: 780px; right: -260px; top: 5%; border: 1px solid rgba(229,173,142,.18); border-radius: 50%; box-shadow: 0 0 0 35px rgba(229,173,142,.025), 0 0 0 80px rgba(229,173,142,.02), 0 0 0 135px rgba(229,173,142,.015); pointer-events: none; }
+    .hero::before { content: "RMG"; position: absolute; right: -4vw; top: 14%; color: rgba(236,240,241,.035); font: 800 clamp(220px, 38vw, 560px)/.8 var(--display); letter-spacing: -.13em; pointer-events: none; }
+    .hero::after { content: ""; position: absolute; width: 780px; height: 780px; right: -260px; top: 5%; border: 1px solid rgba(189,195,199,.18); border-radius: 50%; box-shadow: 0 0 0 35px rgba(189,195,199,.025), 0 0 0 80px rgba(189,195,199,.02), 0 0 0 135px rgba(189,195,199,.015); pointer-events: none; }
     .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.18fr .82fr; gap: 58px; align-items: center; }
     .eyebrow { display: flex; align-items: center; gap: 12px; color: var(--clay); font-size: 9px; font-weight: 700; letter-spacing: .23em; text-transform: uppercase; margin-bottom: 27px; }
     .eyebrow::before { content: ""; width: 33px; height: 1px; background: currentColor; }
     .hero h1 { max-width: 790px; font: 800 clamp(68px, 9.2vw, 130px)/.78 var(--display); letter-spacing: -.105em; text-transform: uppercase; }
     .hero h1 span { display: block; white-space: nowrap; }
     .hero h1 em { display: block; margin: 12px 0 12px .055em; color: var(--terra-2); font: italic 500 clamp(48px, 6.3vw, 86px)/.91 var(--serif); letter-spacing: -.07em; text-transform: none; }
-    .hero-copy { max-width: 485px; margin-top: 31px; color: rgba(255,250,244,.68); font-size: 13px; line-height: 1.9; }
+    .hero-copy { max-width: 485px; margin-top: 31px; color: rgba(236,240,241,.68); font-size: 13px; line-height: 1.9; }
     .hero-copy strong { color: var(--cream); }
     .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 26px; margin-top: 31px; }
     .btn { min-height: 51px; display: inline-flex; align-items: center; justify-content: center; gap: 15px; padding: 0 22px; color: white; background: var(--terra); border: 1px solid var(--terra); font-size: 9px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; transition: .25s; }
     .btn span { font-size: 16px; transition: transform .25s; }
     .btn:hover { background: var(--terra-2); border-color: var(--terra-2); color: var(--ink); transform: translateY(-3px); }
     .btn:hover span { transform: translate(4px,-3px); }
-    .hero-secondary { color: rgba(255,250,244,.78); font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; border-bottom: 1px solid rgba(255,250,244,.5); padding-bottom: 7px; transition: .2s; }
+    .hero-secondary { color: rgba(236,240,241,.78); font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; border-bottom: 1px solid rgba(236,240,241,.5); padding-bottom: 7px; transition: .2s; }
     .hero-secondary:hover { color: var(--clay); border-color: var(--clay); }
-    .hero-meta { display: flex; align-items: center; gap: 13px; flex-wrap: wrap; margin-top: 47px; color: rgba(255,250,244,.47); font-size: 8px; letter-spacing: .15em; text-transform: uppercase; }
+    .hero-meta { display: flex; align-items: center; gap: 13px; flex-wrap: wrap; margin-top: 47px; color: rgba(236,240,241,.47); font-size: 8px; letter-spacing: .15em; text-transform: uppercase; }
     .hero-meta strong { color: var(--clay); }
-    .hero-meta i { width: 28px; height: 1px; background: rgba(255,250,244,.3); }
+    .hero-meta i { width: 28px; height: 1px; background: rgba(236,240,241,.3); }
     .hero-visual { position: relative; width: min(100%, 440px); justify-self: end; padding: 0 0 25px 0; transform-style: preserve-3d; transition: transform .2s ease-out; }
-    .hero-visual::before { content: ""; position: absolute; inset: 20px -17px -3px 17px; border: 1px solid rgba(229,173,142,.65); transform: rotate(3deg); }
-    .visual-frame { position: relative; z-index: 1; aspect-ratio: 4/5.1; overflow: hidden; background: linear-gradient(145deg, #d28d6c, #794431 58%, #31231e); box-shadow: 20px 20px 0 rgba(182,94,64,.18); }
-    .visual-frame::before { content: ""; position: absolute; width: 86%; aspect-ratio: 1; border: 1px solid rgba(255,250,244,.5); border-radius: 50%; left: 7%; top: 8%; box-shadow: 0 0 0 23px rgba(255,250,244,.06), 0 0 0 52px rgba(255,250,244,.04), 0 0 0 85px rgba(255,250,244,.025); }
-    .visual-frame::after { content: ""; position: absolute; width: 94%; height: 58%; bottom: -15%; left: 3%; border-radius: 50% 50% 0 0; background: linear-gradient(160deg, rgba(237,184,151,.9), rgba(93,48,35,.98)); box-shadow: inset 0 15px 35px rgba(255,250,244,.08); }
+    .hero-visual::before { content: ""; position: absolute; inset: 20px -17px -3px 17px; border: 1px solid rgba(189,195,199,.65); transform: rotate(3deg); }
+    .visual-frame { position: relative; z-index: 1; aspect-ratio: 4/5.1; overflow: hidden; background: linear-gradient(145deg, #BDC3C7, #7F8C8D 58%, #34495E); box-shadow: 20px 20px 0 rgba(52,73,94,.18); }
+    .visual-frame::before { content: ""; position: absolute; width: 86%; aspect-ratio: 1; border: 1px solid rgba(236,240,241,.5); border-radius: 50%; left: 7%; top: 8%; box-shadow: 0 0 0 23px rgba(236,240,241,.06), 0 0 0 52px rgba(236,240,241,.04), 0 0 0 85px rgba(236,240,241,.025); }
+    .visual-frame::after { content: ""; position: absolute; width: 94%; height: 58%; bottom: -15%; left: 3%; border-radius: 50% 50% 0 0; background: linear-gradient(160deg, rgba(237,184,151,.9), rgba(93,48,35,.98)); box-shadow: inset 0 15px 35px rgba(236,240,241,.08); }
     .visual-monogram { position: absolute; z-index: 2; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--cream); text-shadow: 0 12px 40px rgba(0,0,0,.18); }
     .visual-monogram strong { font: 800 clamp(135px, 18vw, 230px)/.8 var(--display); letter-spacing: -.15em; transform: translateX(-12px); }
     .visual-monogram span { margin-top: 20px; font-size: 8px; letter-spacing: .27em; text-transform: uppercase; }
@@ -86,7 +86,7 @@
     .visual-tag b { display: block; margin-top: 5px; font: 700 17px var(--display); letter-spacing: -.04em; text-transform: none; }
     .visual-stamp { position: absolute; z-index: 5; top: 43px; left: -39px; width: 82px; height: 82px; display: grid; place-items: center; text-align: center; background: var(--terra); color: white; font: italic 14px/1.2 var(--serif); transform: rotate(-8deg); }
     .visual-stamp small { display: block; font: 800 7px var(--sans); letter-spacing: .13em; text-transform: uppercase; }
-    .hero-bottom { position: absolute; z-index: 2; bottom: 24px; left: 50%; width: min(var(--max), calc(100% - 80px)); transform: translateX(-50%); display: flex; justify-content: space-between; align-items: center; color: rgba(255,250,244,.4); font-size: 8px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    .hero-bottom { position: absolute; z-index: 2; bottom: 24px; left: 50%; width: min(var(--max), calc(100% - 80px)); transform: translateX(-50%); display: flex; justify-content: space-between; align-items: center; color: rgba(236,240,241,.4); font-size: 8px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
     .scroll-cue { display: inline-flex; align-items: center; gap: 12px; }
     .scroll-cue i { width: 34px; height: 1px; background: var(--clay); animation: cue 1.4s ease-in-out infinite; transform-origin: left; }
     @keyframes cue { 0%,100% { transform: scaleX(.35); opacity: .4; } 50% { transform: scaleX(1); opacity: 1; } }
@@ -110,39 +110,55 @@
     .split-feature { padding: 70px 0 45px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .feature-panel { min-height: 405px; position: relative; isolation: isolate; overflow: hidden; padding: clamp(28px, 4vw, 52px); color: var(--cream); display: flex; flex-direction: column; align-items: flex-start; }
     .feature-panel.school { background: var(--terra); }
-    .feature-panel.eco { background: #34332b; }
-    .feature-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .33; background: repeating-radial-gradient(ellipse at 90% 95%, transparent 0 29px, rgba(255,250,244,.22) 30px 31px, transparent 32px 58px); }
+    .feature-panel.eco { background: #34495E; }
+    .feature-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .33; background: repeating-radial-gradient(ellipse at 90% 95%, transparent 0 29px, rgba(236,240,241,.22) 30px 31px, transparent 32px 58px); }
     .feature-kicker { font-size: 8px; font-weight: 800; letter-spacing: .2em; }
     .feature-panel h2 { margin-top: 54px; font: 800 clamp(46px, 6vw, 80px)/.8 var(--display); letter-spacing: -.09em; }
     .feature-panel h2 em { display: inline-block; margin-top: 7px; font: italic 500 .77em/1 var(--serif); letter-spacing: -.05em; }
-    .feature-panel p { max-width: 330px; margin-top: 22px; color: rgba(255,250,244,.78); font-size: 11px; line-height: 1.9; }
+    .feature-panel p { max-width: 330px; margin-top: 22px; color: rgba(236,240,241,.78); font-size: 11px; line-height: 1.9; }
     .feature-link { margin-top: auto; padding-top: 28px; display: inline-flex; align-items: center; gap: 19px; font-size: 8px; font-weight: 800; letter-spacing: .16em; }
     .feature-link span { font-size: 17px; transition: transform .2s; }
     .feature-link:hover span { transform: translate(4px,-4px); }
-    .feature-ghost { position: absolute; right: 12px; bottom: -72px; z-index: -1; color: rgba(255,250,244,.1); font: 800 clamp(150px, 22vw, 290px)/1 var(--display); letter-spacing: -.13em; }
+    .feature-ghost { position: absolute; right: 12px; bottom: -72px; z-index: -1; color: rgba(236,240,241,.1); font: 800 clamp(150px, 22vw, 290px)/1 var(--display); letter-spacing: -.13em; }
 
     /* About */
     .about { background: var(--paper); }
     .about-grid { display: grid; grid-template-columns: 1fr .9fr; gap: 90px; align-items: center; }
-    .about-copy p { color: #74655b; font-size: 13px; line-height: 2; margin-bottom: 18px; }
+    .about-copy p { color: #7F8C8D; font-size: 13px; line-height: 2; margin-bottom: 18px; }
     .about-copy strong { color: var(--ink); }
     .quote { margin-top: 42px; padding: 20px 0 20px 24px; border-left: 2px solid var(--terra); font: italic 500 24px/1.4 var(--serif); }
     .quote small { display: block; margin-top: 11px; color: var(--muted); font: 800 8px var(--sans); letter-spacing: .17em; text-transform: uppercase; }
     .profile-board { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; transform: rotate(1.5deg); }
     .profile-tile { min-height: 145px; display: flex; flex-direction: column; justify-content: space-between; padding: 20px; background: var(--ink); color: var(--cream); }
     .profile-tile:nth-child(2) { background: var(--paper-2); color: var(--ink); }
-    .profile-tile:nth-child(3) { background: #ded0c1; color: var(--ink); }
+    .profile-tile:nth-child(3) { background: #BDC3C7; color: var(--ink); }
     .profile-tile:nth-child(4) { background: var(--terra); color: white; }
     .profile-tile .symbol { font: 24px var(--serif); color: var(--clay); }
     .profile-tile:nth-child(2) .symbol, .profile-tile:nth-child(3) .symbol { color: var(--terra); }
     .profile-tile b { font: 700 16px var(--display); letter-spacing: -.04em; }
     .profile-tile small { display: block; margin-top: 5px; font-size: 8px; letter-spacing: .16em; text-transform: uppercase; opacity: .7; }
 
+    /* Achievements */
+    .achievements { background: linear-gradient(135deg, #ECF0F1, #BDC3C7); }
+    .achievement-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .achievement-card { min-height: 330px; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(25px, 3.5vw, 43px); border: 1px solid rgba(44,62,80,.17); }
+    .achievement-card::before { content: ""; position: absolute; z-index: -1; width: 290px; height: 290px; right: -110px; bottom: -155px; border: 1px solid currentColor; border-radius: 50%; opacity: .18; box-shadow: 0 0 0 25px rgba(236,240,241,.045), 0 0 0 55px rgba(236,240,241,.035); transition: transform .65s ease; }
+    .achievement-card:hover::before { transform: scale(1.2) translate(-8px,-8px); }
+    .achievement-card.school { background: linear-gradient(145deg, #34495E, #2C3E50); color: #ECF0F1; }
+    .achievement-card.stem { background: linear-gradient(145deg, #ECF0F1, #BDC3C7); color: #2C3E50; }
+    .achievement-top { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 8px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
+    .achievement-top span:last-child { padding: 8px 10px; border: 1px solid currentColor; opacity: .72; }
+    .achievement-number { margin-top: auto; padding-top: 42px; font: 800 clamp(64px, 8vw, 105px)/.8 var(--display); letter-spacing: -.12em; opacity: .16; }
+    .achievement-card h3 { max-width: 470px; margin-top: 18px; font: 700 clamp(25px, 3.2vw, 39px)/1.05 var(--display); letter-spacing: -.065em; }
+    .achievement-card p { max-width: 420px; margin-top: 13px; color: inherit; opacity: .72; font-size: 11px; line-height: 1.9; }
+    .achievement-foot { display: flex; align-items: center; gap: 10px; margin-top: 23px; padding-top: 14px; border-top: 1px solid currentColor; width: 100%; opacity: .78; font-size: 8px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .achievement-foot b { font-size: 15px; }
+
     /* Areas of interest */
     .interest-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; }
     .interest-card { min-height: 235px; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; padding: 23px; border: 1px solid var(--line); background: var(--cream); transition: transform .3s, box-shadow .3s, border-color .3s; }
-    .interest-card::after { content: attr(data-number); position: absolute; z-index: -1; right: 6px; bottom: -40px; color: rgba(182,94,64,.09); font: 800 150px/1 var(--display); letter-spacing: -.12em; transition: transform .4s; }
-    .interest-card:hover { transform: translateY(-7px); border-color: rgba(182,94,64,.55); box-shadow: 0 20px 40px rgba(67,43,30,.08); }
+    .interest-card::after { content: attr(data-number); position: absolute; z-index: -1; right: 6px; bottom: -40px; color: rgba(52,73,94,.09); font: 800 150px/1 var(--display); letter-spacing: -.12em; transition: transform .4s; }
+    .interest-card:hover { transform: translateY(-7px); border-color: rgba(52,73,94,.55); box-shadow: 0 20px 40px rgba(44,62,80,.08); }
     .interest-card:hover::after { transform: rotate(-10deg) scale(1.1); }
     .interest-top { display: flex; justify-content: space-between; color: var(--terra); font-size: 8px; font-weight: 800; letter-spacing: .15em; }
     .interest-icon { font: 25px var(--serif); }
@@ -151,22 +167,22 @@
 
     /* Renewable energy */
     .energy { position: relative; overflow: hidden; padding: 112px 0 100px; background: var(--ink); color: var(--cream); }
-    .energy::before { content: ""; position: absolute; width: 760px; height: 760px; top: -390px; right: -180px; border: 1px solid rgba(229,173,142,.22); border-radius: 50%; box-shadow: 0 0 0 35px rgba(229,173,142,.025), 0 0 0 78px rgba(229,173,142,.02), 0 0 0 130px rgba(229,173,142,.015); }
+    .energy::before { content: ""; position: absolute; width: 760px; height: 760px; top: -390px; right: -180px; border: 1px solid rgba(189,195,199,.22); border-radius: 50%; box-shadow: 0 0 0 35px rgba(189,195,199,.025), 0 0 0 78px rgba(189,195,199,.02), 0 0 0 130px rgba(189,195,199,.015); }
     .energy .section-index { color: var(--clay); }
     .energy-head { display: grid; grid-template-columns: 1.2fr .8fr; gap: 55px; align-items: end; margin-top: 22px; }
     .energy-head h2 { font: 800 clamp(50px, 7.4vw, 100px)/.81 var(--display); letter-spacing: -.1em; }
     .energy-head h2 em { color: var(--clay); font: italic 500 .73em/1 var(--serif); letter-spacing: -.06em; }
-    .energy-head p { max-width: 390px; color: rgba(255,250,244,.65); font-size: 12px; line-height: 1.95; }
+    .energy-head p { max-width: 390px; color: rgba(236,240,241,.65); font-size: 12px; line-height: 1.95; }
     .energy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 60px; }
-    .energy-card { min-height: 415px; padding: 23px; background: #352d28; border: 1px solid rgba(255,250,244,.12); display: flex; flex-direction: column; transition: transform .35s, background .35s, border-color .35s; }
-    .energy-card:hover { transform: translateY(-8px); background: #43362f; border-color: rgba(229,173,142,.55); }
+    .energy-card { min-height: 415px; padding: 23px; background: #34495E; border: 1px solid rgba(236,240,241,.12); display: flex; flex-direction: column; transition: transform .35s, background .35s, border-color .35s; }
+    .energy-card:hover { transform: translateY(-8px); background: #2C3E50; border-color: rgba(189,195,199,.55); }
     .energy-card-top { display: flex; justify-content: space-between; color: var(--clay); font-size: 8px; font-weight: 800; letter-spacing: .17em; }
     .energy-icon { font: 29px var(--serif); }
     .energy-art { height: 145px; display: grid; place-items: center; margin: 22px 0 25px; position: relative; overflow: hidden; }
-    .energy-art::before { content: ""; position: absolute; width: 170px; height: 170px; border: 1px solid rgba(229,173,142,.18); border-radius: 50%; box-shadow: 0 0 0 20px rgba(229,173,142,.03), 0 0 0 42px rgba(229,173,142,.025); }
+    .energy-art::before { content: ""; position: absolute; width: 170px; height: 170px; border: 1px solid rgba(189,195,199,.18); border-radius: 50%; box-shadow: 0 0 0 20px rgba(189,195,199,.03), 0 0 0 42px rgba(189,195,199,.025); }
     .solar-panel { z-index: 1; display: grid; grid-template-columns: repeat(3, 38px); grid-template-rows: repeat(2, 25px); gap: 4px; transform: skewY(-12deg) rotate(-3deg); }
-    .solar-panel i { border: 1px solid var(--clay); background: linear-gradient(135deg, rgba(229,173,142,.28), rgba(229,173,142,.04)); }
-    .solar-sun { position: absolute; right: 29%; top: 12%; width: 24px; height: 24px; border-radius: 50%; background: var(--clay); box-shadow: 0 0 32px rgba(229,173,142,.45); }
+    .solar-panel i { border: 1px solid var(--clay); background: linear-gradient(135deg, rgba(189,195,199,.28), rgba(189,195,199,.04)); }
+    .solar-sun { position: absolute; right: 29%; top: 12%; width: 24px; height: 24px; border-radius: 50%; background: var(--clay); box-shadow: 0 0 32px rgba(189,195,199,.45); }
     .water-lines { z-index: 1; color: var(--clay); font: 44px/ .55 var(--serif); transform: rotate(-9deg); }
     .water-lines span { display: block; }
     .water-lines span:nth-child(2) { margin-left: 42px; }
@@ -179,15 +195,12 @@
     @keyframes spin { to { transform: rotate(360deg); } }
     .energy-label { color: var(--clay); font-size: 8px; font-weight: 800; letter-spacing: .17em; }
     .energy-card h3 { margin-top: 9px; font: 700 25px var(--display); letter-spacing: -.06em; }
-    .energy-card p { margin-top: 11px; color: rgba(255,250,244,.62); font-size: 10px; line-height: 1.9; }
-    .energy-note { display: flex; align-items: flex-start; gap: 14px; margin-top: 26px; padding-top: 19px; border-top: 1px solid rgba(255,250,244,.15); color: rgba(255,250,244,.58); font-size: 9px; line-height: 1.8; }
+    .energy-card p { margin-top: 11px; color: rgba(236,240,241,.62); font-size: 10px; line-height: 1.9; }
+    .energy-note { display: flex; align-items: flex-start; gap: 14px; margin-top: 26px; padding-top: 19px; border-top: 1px solid rgba(236,240,241,.15); color: rgba(236,240,241,.58); font-size: 9px; line-height: 1.8; }
     .energy-note b { flex: 0 0 auto; padding: 7px 9px; background: var(--terra); color: white; font-size: 7px; letter-spacing: .14em; }
 
     /* Journey */
-    .journey { display: grid; grid-template-columns: .78fr 1.22fr; gap: 90px; align-items: start; }
-    .journey-aside { position: sticky; top: 115px; }
-    .journey-aside .section-title { margin-top: 23px; }
-    .journey-aside p { max-width: 310px; margin-top: 20px; color: var(--muted); font-size: 11px; line-height: 1.9; }
+    .journey { display: block; }
     .journey-list { border-top: 1px solid var(--line); }
     .journey-item { display: grid; grid-template-columns: 85px 1fr; gap: 25px; padding: 27px 0; border-bottom: 1px solid var(--line); }
     .journey-code { color: var(--terra); font-size: 8px; font-weight: 800; letter-spacing: .15em; padding-top: 6px; }
@@ -200,33 +213,36 @@
     .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px 24px; }
     .project-card { min-width: 0; }
     .project-art { min-height: 330px; aspect-ratio: 1.5/1; position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center; justify-content: center; }
-    .project-art.robot { background: linear-gradient(140deg, #c77b59, #8e4934); }
-    .project-art.web { background: linear-gradient(140deg, #eadbcb, #b98d73); }
-    .project-art.eco { background: linear-gradient(140deg, #454739, #252a22); }
-    .project-art::before { content: ""; position: absolute; z-index: -1; width: 250px; height: 250px; border: 1px solid rgba(255,250,244,.45); border-radius: 50%; box-shadow: 0 0 0 23px rgba(255,250,244,.08), 0 0 0 48px rgba(255,250,244,.045); transition: transform .6s; }
+    .project-art.robot { background: linear-gradient(140deg, #7F8C8D, #2C3E50); }
+    .project-art.web { background: linear-gradient(140deg, #ECF0F1, #BDC3C7); }
+    .project-art.eco { background: linear-gradient(140deg, #7F8C8D, #2C3E50); }
+    .project-art.hydro { background: linear-gradient(140deg, #BDC3C7, #7F8C8D 52%, #34495E); }
+    .project-art::before { content: ""; position: absolute; z-index: -1; width: 250px; height: 250px; border: 1px solid rgba(236,240,241,.45); border-radius: 50%; box-shadow: 0 0 0 23px rgba(236,240,241,.08), 0 0 0 48px rgba(236,240,241,.045); transition: transform .6s; }
     .project-card:hover .project-art::before { transform: scale(1.18) rotate(12deg); }
-    .project-art.web::before { border-color: rgba(33,27,24,.3); box-shadow: 0 0 0 23px rgba(33,27,24,.06), 0 0 0 48px rgba(33,27,24,.035); }
-    .project-word { font: 800 clamp(48px, 7vw, 90px)/.78 var(--display); letter-spacing: -.1em; text-align: center; color: rgba(255,250,244,.94); transform: rotate(-6deg); transition: transform .45s; }
-    .project-art.web .project-word { color: #8f4f38; transform: rotate(5deg); }
+    .project-art.web::before { border-color: rgba(44,62,80,.3); box-shadow: 0 0 0 23px rgba(44,62,80,.06), 0 0 0 48px rgba(44,62,80,.035); }
+    .project-word { font: 800 clamp(48px, 7vw, 90px)/.78 var(--display); letter-spacing: -.1em; text-align: center; color: rgba(236,240,241,.94); transform: rotate(-6deg); transition: transform .45s; }
+    .project-art.web .project-word { color: #2C3E50; transform: rotate(5deg); }
+    .project-art.hydro .project-word { color: #ECF0F1; font-size: clamp(42px, 6vw, 76px); transform: rotate(-4deg); }
     .project-card:hover .project-word { transform: rotate(0) scale(1.07); }
-    .project-stamp { position: absolute; right: 18px; bottom: 17px; width: 64px; height: 64px; display: grid; place-items: center; border: 1px solid rgba(255,250,244,.7); border-radius: 50%; color: white; text-align: center; font: italic 11px/1.2 var(--serif); transform: rotate(-12deg); }
-    .project-art.web .project-stamp { color: #8f4f38; border-color: #8f4f38; }
+    .project-stamp { position: absolute; right: 18px; bottom: 17px; width: 64px; height: 64px; display: grid; place-items: center; border: 1px solid rgba(236,240,241,.7); border-radius: 50%; color: white; text-align: center; font: italic 11px/1.2 var(--serif); transform: rotate(-12deg); }
+    .project-art.web .project-stamp { color: #2C3E50; border-color: #2C3E50; }
+    .project-art.hydro .project-stamp { color: #ECF0F1; border-color: rgba(236,240,241,.8); width: 78px; height: 78px; font-size: 9px; }
     .project-meta { display: flex; justify-content: space-between; gap: 15px; align-items: baseline; margin-top: 18px; }
     .project-meta h3 { font: 700 22px var(--display); letter-spacing: -.04em; }
     .project-meta span { color: var(--terra); font-size: 8px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; white-space: nowrap; }
-    .project-desc { max-width: 505px; margin-top: 9px; color: #76665c; font-size: 10px; line-height: 1.9; }
+    .project-desc { max-width: 505px; margin-top: 9px; color: #7F8C8D; font-size: 10px; line-height: 1.9; }
     .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
-    .tags span { padding: 7px 10px; border: 1px solid rgba(33,27,24,.17); color: #75665c; font-size: 8px; letter-spacing: .05em; }
+    .tags span { padding: 7px 10px; border: 1px solid rgba(44,62,80,.17); color: #7F8C8D; font-size: 8px; letter-spacing: .05em; }
 
     /* Closing footer: no contact / let's talk section */
     .closing { position: relative; overflow: hidden; padding: 95px 0 75px; background: var(--ink); color: var(--cream); }
-    .closing::before { content: "KEEP GOING"; position: absolute; bottom: -40px; left: 50%; transform: translateX(-50%); color: rgba(255,250,244,.035); white-space: nowrap; font: 800 clamp(90px, 19vw, 250px)/1 var(--display); letter-spacing: -.1em; }
+    .closing::before { content: "KEEP GOING"; position: absolute; bottom: -40px; left: 50%; transform: translateX(-50%); color: rgba(236,240,241,.035); white-space: nowrap; font: 800 clamp(90px, 19vw, 250px)/1 var(--display); letter-spacing: -.1em; }
     .closing-inner { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 35px; align-items: end; }
     .closing-kicker { color: var(--clay); font-size: 8px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
     .closing h2 { margin-top: 18px; font: 800 clamp(43px, 6.5vw, 82px)/.86 var(--display); letter-spacing: -.09em; text-transform: uppercase; }
     .closing h2 em { color: var(--terra-2); font: italic 500 .78em/1 var(--serif); text-transform: none; letter-spacing: -.05em; }
-    .closing-note { max-width: 250px; color: rgba(255,250,244,.57); font-size: 10px; line-height: 1.9; text-align: right; }
-    footer { position: relative; z-index: 1; padding: 23px 0; background: var(--ink); border-top: 1px solid rgba(255,250,244,.13); color: rgba(255,250,244,.48); }
+    .closing-note { max-width: 250px; color: rgba(236,240,241,.57); font-size: 10px; line-height: 1.9; text-align: right; }
+    footer { position: relative; z-index: 1; padding: 23px 0; background: var(--ink); border-top: 1px solid rgba(236,240,241,.13); color: rgba(236,240,241,.48); }
     .footer-row { display: flex; justify-content: space-between; gap: 20px; font-size: 8px; letter-spacing: .08em; text-transform: uppercase; }
     .footer-row strong { color: var(--clay); }
     .back-top { position: fixed; z-index: 90; right: 22px; bottom: 22px; width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid var(--terra); background: var(--cream); color: var(--terra); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(10px); transition: .25s; }
@@ -247,6 +263,7 @@
       .about-grid { gap: 50px; }
       .journey { gap: 50px; }
       .interest-grid { grid-template-columns: repeat(2, 1fr); }
+      .achievement-grid { grid-template-columns: 1fr 1fr; }
       .energy-head { grid-template-columns: 1fr; gap: 22px; }
       .energy-head p { max-width: 600px; }
     }
@@ -256,7 +273,7 @@
       .brand { max-width: 245px; font-size: 9px; gap: 8px; }
       .brand-mark { width: 33px; height: 33px; flex: 0 0 33px; }
       .menu-toggle { display: block; }
-      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 23px 22px 28px; background: #211b18; border-bottom: 1px solid rgba(255,255,255,.15); flex-direction: column; align-items: flex-start; gap: 22px; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 23px 22px 28px; background: #2C3E50; border-bottom: 1px solid rgba(236,240,241,.15); flex-direction: column; align-items: flex-start; gap: 22px; }
       .nav-links.open { display: flex; }
       .nav-links a { font-size: 10px; }
       .hero { min-height: auto; padding: 116px 0 92px; }
@@ -282,6 +299,8 @@
       .profile-board { transform: rotate(.8deg); }
       .profile-tile { min-height: 125px; padding: 17px; }
       .profile-tile b { font-size: 14px; }
+      .achievement-grid { grid-template-columns: 1fr; gap: 10px; }
+      .achievement-card { min-height: 290px; }
       .interest-grid { gap: 9px; }
       .interest-card { min-height: 205px; padding: 18px; }
       .interest-card h3 { font-size: 19px; }
@@ -291,9 +310,6 @@
       .energy-grid { grid-template-columns: 1fr; gap: 10px; margin-top: 38px; }
       .energy-card { min-height: 375px; }
       .energy-art { height: 115px; }
-      .journey { grid-template-columns: 1fr; gap: 34px; }
-      .journey-aside { position: static; }
-      .journey-aside p { max-width: 480px; }
       .journey-item { grid-template-columns: 65px 1fr; gap: 15px; padding: 22px 0; }
       .journey-item h3 { font-size: 18px; }
       .project-grid { grid-template-columns: 1fr; gap: 37px; }
@@ -318,6 +334,161 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+
+    /* PALETTE BARU: biru-navy, slate, abu-abu, dan putih lembut */
+    body {
+      background: var(--paper);
+      background-image: linear-gradient(rgba(44,62,80,.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(44,62,80,.025) 1px, transparent 1px);
+      background-size: 38px 38px;
+    }
+    ::selection { background: var(--ink-2); color: var(--cream); }
+    .progress { background: linear-gradient(90deg, #7F8C8D, #BDC3C7, #ECF0F1); box-shadow: 0 0 12px rgba(189,195,199,.55); }
+    .site-header { background: rgba(44,62,80,.94); border-bottom-color: rgba(236,240,241,.14); }
+    .site-header.scrolled { background: rgba(44,62,80,.985); box-shadow: 0 12px 40px rgba(44,62,80,.2); }
+    .brand-mark { background: var(--paper-2); color: var(--ink); box-shadow: 0 5px 18px rgba(189,195,199,.22); }
+    .brand-name b, .closing-kicker, .footer-row strong { color: var(--paper-2); }
+    .nav-links a::after { background: var(--paper-2); }
+    .nav-links a:hover, .nav-links a.active { color: var(--paper-2); }
+    .hero {
+      background: radial-gradient(circle at 76% 38%, rgba(127,140,141,.23), transparent 34%),
+                  linear-gradient(122deg, #2C3E50 0%, #34495E 58%, #2C3E50 100%);
+    }
+    .hero::before { color: rgba(236,240,241,.045); animation: slowDrift 12s ease-in-out infinite alternate; }
+    .hero::after { border-color: rgba(189,195,199,.2); box-shadow: 0 0 0 35px rgba(189,195,199,.035), 0 0 0 80px rgba(189,195,199,.025), 0 0 0 135px rgba(189,195,199,.018); animation: orbit 55s linear infinite; }
+    .eyebrow, .hero-meta strong { color: var(--paper-2); }
+    .hero h1 em, .energy-head h2 em, .closing h2 em { color: var(--paper-2); }
+    .hero-copy { color: rgba(236,240,241,.76); }
+    .hero-copy strong { color: var(--cream); }
+    .btn { background: var(--paper-2); border-color: var(--paper-2); color: var(--ink); box-shadow: 0 8px 22px rgba(0,0,0,.1); position: relative; overflow: hidden; }
+    .btn::before { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 25%, rgba(236,240,241,.75) 48%, transparent 70%); transform: translateX(-130%); transition: transform .7s ease; }
+    .btn:hover { background: var(--cream); border-color: var(--cream); color: var(--ink); }
+    .btn:hover::before { transform: translateX(130%); }
+    .hero-secondary:hover { color: var(--paper-2); border-color: var(--paper-2); }
+    .visual-frame {
+      background: radial-gradient(circle at 55% 25%, rgba(236,240,241,.52), transparent 28%),
+                  linear-gradient(145deg, #7F8C8D, #34495E 60%, #2C3E50);
+      box-shadow: 20px 20px 0 rgba(189,195,199,.18);
+      animation: floatFrame 7s ease-in-out infinite;
+    }
+    .visual-frame::before { border-color: rgba(236,240,241,.55); box-shadow: 0 0 0 23px rgba(236,240,241,.07), 0 0 0 52px rgba(236,240,241,.045), 0 0 0 85px rgba(236,240,241,.025); }
+    .visual-frame::after { background: linear-gradient(160deg, rgba(189,195,199,.78), rgba(44,62,80,.95)); }
+    .visual-stamp { background: var(--paper-2); color: var(--ink); animation: stampFloat 5s ease-in-out infinite; }
+    .visual-tag { border-left-color: var(--ink-2); }
+    .scroll-cue i { background: var(--paper-2); }
+    .ticker { background: var(--paper-2); color: var(--ink); }
+    .ticker-track b { color: var(--ink-2); }
+    .ticker:hover .ticker-track { animation-play-state: paused; }
+    .section-index, .section-title em, .journey-code, .journey-item small, .project-meta span { color: var(--ink-2); }
+    .feature-panel.school { background: linear-gradient(140deg, #34495E, #2C3E50); }
+    .feature-panel.eco { background: linear-gradient(140deg, #7F8C8D, #34495E); }
+    .feature-panel::before { background: repeating-radial-gradient(ellipse at 90% 95%, transparent 0 29px, rgba(236,240,241,.2) 30px 31px, transparent 32px 58px); }
+    .feature-panel { transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s; }
+    .feature-panel:hover { transform: translateY(-6px); box-shadow: 0 22px 55px rgba(44,62,80,.16); }
+    .feature-ghost { color: rgba(236,240,241,.1); }
+    .about-copy p { color: #52616b; }
+    .quote { border-left-color: var(--ink-2); }
+    .profile-board { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+    .profile-board:hover { transform: rotate(0deg) translateY(-4px); }
+    .profile-tile { box-shadow: 0 8px 20px rgba(44,62,80,.07); transition: transform .35s, box-shadow .35s; }
+    .profile-tile:nth-child(2) { background: var(--paper-2); }
+    .profile-tile:nth-child(3) { background: #ECF0F1; border: 1px solid rgba(44,62,80,.15); }
+    .profile-tile:nth-child(4) { background: var(--ink-2); color: var(--cream); }
+    .profile-tile .symbol, .profile-tile:nth-child(2) .symbol, .profile-tile:nth-child(3) .symbol { color: var(--ink-2); }
+    .profile-tile:nth-child(4) .symbol { color: var(--paper-2); }
+    .profile-tile:hover { transform: translateY(-5px) scale(1.015); box-shadow: 0 16px 28px rgba(44,62,80,.15); }
+    .interest-card { background: rgba(236,240,241,.88); backdrop-filter: blur(8px); }
+    .interest-card::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; background: radial-gradient(220px circle at var(--spot-x,50%) var(--spot-y,50%), rgba(189,195,199,.55), transparent 72%); transition: opacity .3s; }
+    .interest-card:hover::before { opacity: 1; }
+    .interest-card::after { color: rgba(52,73,94,.08); }
+    .interest-card:hover { border-color: rgba(52,73,94,.55); box-shadow: 0 20px 42px rgba(44,62,80,.12); }
+    .interest-top { color: var(--ink-2); }
+    .energy { background: radial-gradient(circle at 84% 18%, rgba(127,140,141,.19), transparent 29%), linear-gradient(135deg, #2C3E50, #34495E); }
+    .energy::before { border-color: rgba(189,195,199,.2); box-shadow: 0 0 0 35px rgba(189,195,199,.03), 0 0 0 78px rgba(189,195,199,.022), 0 0 0 130px rgba(189,195,199,.016); animation: orbit 60s linear infinite reverse; }
+    .energy .section-index, .energy-card-top, .energy-label { color: var(--paper-2); }
+    .energy-head h2 em { color: var(--paper-2); }
+    .energy-card { background: rgba(52,73,94,.88); border-color: rgba(236,240,241,.16); position: relative; overflow: hidden; }
+    .energy-card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(250px circle at var(--spot-x,50%) var(--spot-y,50%), rgba(189,195,199,.16), transparent 70%); transition: opacity .35s; }
+    .energy-card:hover { background: #34495E; border-color: rgba(189,195,199,.62); box-shadow: 0 18px 40px rgba(0,0,0,.18); }
+    .energy-card:hover::before { opacity: 1; }
+    .energy-art::before { border-color: rgba(189,195,199,.22); box-shadow: 0 0 0 20px rgba(189,195,199,.04), 0 0 0 42px rgba(189,195,199,.025); }
+    .solar-panel i { border-color: var(--paper-2); background: linear-gradient(135deg, rgba(189,195,199,.35), rgba(189,195,199,.06)); }
+    .solar-panel { position: relative; }
+    .solar-panel::after { content: ""; position: absolute; inset: -7px; pointer-events: none; background: linear-gradient(110deg, transparent 25%, rgba(236,240,241,.72) 50%, transparent 72%); transform: translateX(-130%); animation: solarSweep 4.5s ease-in-out infinite; }
+    .solar-sun { background: var(--paper-2); box-shadow: 0 0 32px rgba(189,195,199,.42); animation: sunPulse 3.2s ease-in-out infinite; }
+    .water-lines { color: var(--paper-2); animation: waterFloat 4.5s ease-in-out infinite; }
+    .water-lines span:nth-child(2) { animation: waveShift 3.2s ease-in-out infinite; }
+    .water-lines span:nth-child(3) { animation: waveShift 3.2s ease-in-out infinite reverse; }
+    .windmill, .windmill::before, .windmill i { background: var(--paper-2); }
+    .energy-note b { background: var(--paper-2); color: var(--ink); }
+    .journey-list { border-color: rgba(44,62,80,.2); }
+    .journey-item { transition: padding-left .3s ease, border-color .3s ease; }
+    .journey-item:hover { padding-left: 12px; border-bottom-color: var(--ink-2); }
+    .projects { background: linear-gradient(135deg, #BDC3C7, #ECF0F1); }
+    .project-art.robot { background: linear-gradient(140deg, #7F8C8D, #34495E); }
+    .project-art.web { background: linear-gradient(140deg, #ECF0F1, #BDC3C7); }
+    .project-art.eco { background: linear-gradient(140deg, #34495E, #2C3E50); }
+    .project-art.hydro {
+      background: linear-gradient(140deg, #BDC3C7 0%, #7F8C8D 48%, #34495E 100%);
+    }
+    .project-art.hydro::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: -100% 0 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(105deg, transparent 0 34px, rgba(236,240,241,.16) 35px 36px, transparent 37px 72px);
+      animation: rainFall 5s linear infinite;
+    }
+    .project-art::before { border-color: rgba(236,240,241,.52); box-shadow: 0 0 0 23px rgba(236,240,241,.09), 0 0 0 48px rgba(236,240,241,.05); }
+    .project-art.web::before { border-color: rgba(44,62,80,.3); box-shadow: 0 0 0 23px rgba(44,62,80,.06), 0 0 0 48px rgba(44,62,80,.035); }
+    .project-art.web .project-word, .project-art.web .project-stamp { color: var(--ink); }
+    .project-art.web .project-stamp { border-color: var(--ink); }
+    .project-art { transition: transform .45s cubic-bezier(.2,.7,.2,1), filter .45s; }
+    .project-card:hover .project-art { filter: saturate(1.08) contrast(1.02); }
+    .project-desc { color: #52616b; }
+    .tags span { border-color: rgba(44,62,80,.2); color: #52616b; transition: background .25s, color .25s, border-color .25s; }
+    .tags span:hover { background: var(--ink-2); border-color: var(--ink-2); color: var(--cream); }
+    .closing { background: radial-gradient(circle at 80% 50%, rgba(127,140,141,.18), transparent 32%), #2C3E50; }
+    .closing::before { color: rgba(236,240,241,.045); }
+    .closing h2 em { color: var(--paper-2); }
+    footer { background: #2C3E50; border-top-color: rgba(236,240,241,.17); }
+    .back-top { border-color: var(--ink-2); background: var(--paper); color: var(--ink); box-shadow: 0 8px 24px rgba(44,62,80,.18); }
+    .back-top:hover { background: var(--ink-2); color: var(--cream); }
+
+    /* Animasi tambahan: gerak halus, kilau, dan respons pointer */
+    @keyframes slowDrift { from { transform: translate3d(0,0,0) scale(1); } to { transform: translate3d(-2.5%,2%,0) scale(1.035); } }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes floatFrame { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes stampFloat { 0%,100% { translate: 0 0; rotate: -8deg; } 50% { translate: 0 -8px; rotate: -3deg; } }
+    @keyframes solarSweep { 0%,20% { transform: translateX(-130%); } 70%,100% { transform: translateX(130%); } }
+    @keyframes sunPulse { 0%,100% { transform: scale(.92); box-shadow: 0 0 18px rgba(189,195,199,.28); } 50% { transform: scale(1.12); box-shadow: 0 0 38px rgba(189,195,199,.58); } }
+    @keyframes waterFloat { 0%,100% { translate: 0 0; } 50% { translate: 8px -5px; } }
+    @keyframes waveShift { 0%,100% { translate: 0 0; } 50% { translate: 12px 0; } }
+    @keyframes rainFall { from { transform: translateY(-35%); } to { transform: translateY(35%); } }
+    .hero-text.visible .eyebrow { animation: fadeRise .7s both; }
+    .hero-text.visible h1 span:first-child { animation: fadeRise .75s .08s both; }
+    .hero-text.visible h1 em { animation: fadeRise .8s .19s both; }
+    .hero-text.visible h1 span:last-child { animation: fadeRise .8s .3s both; }
+    .hero-text.visible .hero-copy { animation: fadeRise .8s .4s both; }
+    @keyframes fadeRise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    .interest-card, .energy-card, .project-card { will-change: transform; }
+    .interest-card:focus-within, .energy-card:focus-within { outline: 2px solid var(--paper-2); outline-offset: 4px; }
+
+    @media (max-width: 700px) {
+      .nav-links { background: #2C3E50; }
+      .hero { background: radial-gradient(circle at 50% 45%, rgba(127,140,141,.2), transparent 38%), linear-gradient(145deg, #2C3E50, #34495E); }
+      .visual-frame { animation-duration: 8s; }
+      .energy-card:hover { transform: translateY(-4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero::before, .hero::after, .energy::before, .visual-frame, .visual-stamp,
+      .solar-panel::after, .solar-sun, .water-lines, .water-lines span, .project-art.hydro::after,
+      .hero-text.visible .eyebrow, .hero-text.visible h1 span, .hero-text.visible h1 em,
+      .hero-text.visible .hero-copy { animation: none !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -329,6 +500,7 @@
       <div class="nav-links" id="navLinks">
         <a class="active" href="#home">Beranda</a>
         <a href="#about">Profil</a>
+        <a href="#achievements">Prestasi</a>
         <a href="#interests">Minat</a>
         <a href="#ecology">Ekologi</a>
         <a href="#journey">Perjalanan</a>
@@ -408,10 +580,35 @@
       </div>
     </section>
 
+    <section class="section achievements" id="achievements">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-index">02 / PENCAPAIAN</div>
+          <div><h2 class="section-title">Langkah penting.<br><em>Pengalaman berharga.</em></h2><p class="section-intro">Dua pencapaian yang menjadi bagian dari perjalanan pendidikan dan ketertarikan saya pada bidang STEM.</p></div>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card school reveal">
+            <div class="achievement-top"><span>PENDIDIKAN</span><span>SMAN 1 PURWAKARTA</span></div>
+            <div class="achievement-number">01</div>
+            <h3>Masuk SMAN 1 Purwakarta</h3>
+            <p>Menjadi bagian dari SMAN 1 Purwakarta dan memulai perjalanan baru sebagai siswa kelas X.</p>
+            <div class="achievement-foot"><b>✳</b><span>Perjalanan pendidikan</span></div>
+          </article>
+          <article class="achievement-card stem reveal delay-1">
+            <div class="achievement-top"><span>PRESTASI STEM</span><span>2025 · TINGKAT SMP</span></div>
+            <div class="achievement-number">02</div>
+            <h3>Finalis STEM 2025</h3>
+            <p>Berhasil menjadi finalis dalam ajang STEM 2025 tingkat SMP melalui pengalaman berkreasi, bekerja sama, dan mengembangkan ide.</p>
+            <div class="achievement-foot"><b>↗</b><span>Finalis · STEM 2025</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="interests">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-index">02 / BIDANG YANG DIMINATI</div>
+          <div class="section-index">03 / BIDANG YANG DIMINATI</div>
           <div><h2 class="section-title">Rasa ingin tahu punya<br><em>banyak arah.</em></h2><p class="section-intro">Perpaduan antara teknologi, kreativitas, sains, dan kepedulian terhadap lingkungan.</p></div>
         </div>
         <div class="interest-grid">
@@ -425,7 +622,7 @@
 
     <section class="energy" id="ecology">
       <div class="wrap">
-        <div class="section-index reveal">03 / TEKNOLOGI × EKOLOGI</div>
+        <div class="section-index reveal">04 / TEKNOLOGI × EKOLOGI</div>
         <div class="energy-head reveal">
           <h2>MENGGERAKKAN<br><em>MASA DEPAN LEBIH BAIK.</em></h2>
           <p>Teknologi bukan hanya dapat mempermudah kehidupan. Saya tertarik mempelajari bagaimana teknologi juga dapat mendukung alam dan membantu kita menggunakan energi secara lebih bijak. Gagasan-gagasan ini ingin saya pelajari dan kembangkan lebih lanjut.</p>
@@ -453,16 +650,12 @@
 
     <section class="section" id="journey">
       <div class="wrap journey">
-        <div class="journey-aside reveal">
-          <div class="section-index">04 / PERJALANAN BELAJAR</div>
-          <h2 class="section-title">Masih dalam<br><em>proses berkembang.</em></h2>
-          <p>Setiap pengalaman memberi saya pelajaran. Berikut beberapa langkah dalam perjalanan saya untuk terus belajar dan mencoba hal baru.</p>
-        </div>
         <div class="journey-list">
-          <article class="journey-item reveal"><div class="journey-code">01 / STEM</div><div><h3>Berkarya melalui eksperimen</h3><p>Bekerja bersama tim membuat konsep robot penyedot debu dan mengeksplorasi cara teknologi membantu menyelesaikan masalah sehari-hari.</p><small>Robotika · Kerja tim · Pemecahan masalah</small></div></article>
-          <article class="journey-item reveal"><div class="journey-code">02 / DIGITAL</div><div><h3>Mengenal dunia web</h3><p>Mempelajari dasar struktur dan tampilan situs web sambil bereksperimen dengan tata letak, warna, dan interaksi.</p><small>HTML · CSS · Pemrograman kreatif</small></div></article>
-          <article class="journey-item reveal"><div class="journey-code">03 / EKOLOGI</div><div><h3>Mengeksplorasi energi terbarukan</h3><p>Mempelajari bagaimana panel surya, pembangkit listrik tenaga air skala kecil, dan turbin angin dapat berkontribusi pada masa depan energi yang lebih bersih.</p><small>Matahari · Air · Angin</small></div></article>
-          <article class="journey-item reveal"><div class="journey-code">04 / SELANJUTNYA</div><div><h3>Mewujudkan lebih banyak gagasan</h3><p>Terus mengenal perangkat baru, mengasah kemampuan, dan mengubah berbagai gagasan sederhana menjadi proyek yang bermanfaat.</p><small>Terus belajar · Terus berkarya</small></div></article>
+          <article class="journey-item reveal"><div class="journey-code">01 / STEM</div><div><h3>Trash Buster</h3><p>Bekerja bersama tim mengembangkan Trash Buster, konsep robot penyedot debu dengan lengan tambahan untuk membantu menjaga kebersihan lingkungan sekolah.</p><small>Robotika · Kerja tim · Pemecahan masalah</small></div></article>
+          <article class="journey-item reveal"><div class="journey-code">02 / STEM</div><div><h3>Hydrological Smart Rain Simulator</h3><p>Mengembangkan proyek simulasi hujan pintar berbasis hidrologi yang saat ini masih berada dalam tahap pengembangan.</p><small>STEM · Hydrology Simulation · Dalam Pengembangan</small></div></article>
+          <article class="journey-item reveal"><div class="journey-code">03 / DIGITAL</div><div><h3>Mengenal dunia web</h3><p>Mempelajari dasar struktur dan tampilan situs web sambil bereksperimen dengan tata letak, warna, dan interaksi.</p><small>HTML · CSS · Pemrograman kreatif</small></div></article>
+          <article class="journey-item reveal"><div class="journey-code">04 / EKOLOGI</div><div><h3>Mengeksplorasi energi terbarukan</h3><p>Mempelajari bagaimana panel surya, pembangkit listrik tenaga air skala kecil, dan turbin angin dapat berkontribusi pada masa depan energi yang lebih bersih.</p><small>Matahari · Air · Angin</small></div></article>
+          <article class="journey-item reveal"><div class="journey-code">05 / SELANJUTNYA</div><div><h3>Mewujudkan lebih banyak gagasan</h3><p>Terus mengenal perangkat baru, mengasah kemampuan, dan mengubah berbagai gagasan sederhana menjadi proyek yang bermanfaat.</p><small>Terus belajar · Terus berkarya</small></div></article>
         </div>
       </div>
     </section>
@@ -470,25 +663,31 @@
     <section class="section projects" id="projects">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-index">05 / KARYA PILIHAN</div>
-          <div><h2 class="section-title">Beberapa hal yang<br><em>pernah saya kerjakan.</em></h2><p class="section-intro">Kumpulan proyek dan eksperimen yang menggambarkan rasa ingin tahu serta proses belajar saya.</p></div>
+          <div class="section-index">06 / KARYA PILIHAN</div>
+          <div><h2 class="section-title">Beberapa hal yang<br><em>pernah saya kerjakan.</em></h2><p class="section-intro">Kumpulan proyek dan eksperimen dari bidang STEM, teknologi, dan ekologi yang menggambarkan rasa ingin tahu serta proses belajar saya.</p></div>
         </div>
         <div class="project-grid">
           <article class="project-card reveal">
-            <div class="project-art robot"><div class="project-word">ROBOT<br>PEMBERSIH.</div><div class="project-stamp">PROYEK<br>STEM</div></div>
-            <div class="project-meta"><h3>Robot Penyedot Debu STEM</h3><span>01 / Robotika</span></div>
-            <p class="project-desc">Proyek STEM sekolah berupa konsep robot penyedot debu yang dilengkapi lengan tambahan untuk membantu menjaga kebersihan lingkungan sekolah.</p>
-            <div class="tags"><span>STEM</span><span>Robotika</span><span>Kerja tim</span></div>
+            <div class="project-art robot"><div class="project-word">TRASH<br>BUSTER.</div><div class="project-stamp">PROYEK<br>STEM</div></div>
+            <div class="project-meta"><h3>Trash Buster</h3><span>01 / STEM · Robotika</span></div>
+            <p class="project-desc">Proyek robot penyedot debu yang dilengkapi lengan tambahan untuk membantu menjaga kebersihan lingkungan sekolah. Dikembangkan sebagai bagian dari kegiatan STEM bersama tim.</p>
+            <div class="tags"><span>STEM</span><span>Robotika</span><span>Kerja Tim</span></div>
           </article>
           <article class="project-card reveal delay-1">
+            <div class="project-art hydro"><div class="project-word">RAIN<br>SIMULATOR.</div><div class="project-stamp">DALAM<br>PENGEMBANGAN</div></div>
+            <div class="project-meta"><h3>Hydrological Smart Rain Simulator</h3><span>02 / STEM</span></div>
+            <p class="project-desc">Proyek simulasi hujan pintar berbasis hidrologi yang saat ini sedang dalam tahap pengembangan.</p>
+            <div class="tags"><span>STEM</span><span>Hydrology Simulation</span><span>Dalam Pengembangan</span></div>
+          </article>
+          <article class="project-card reveal">
             <div class="project-art web"><div class="project-word">RUANG<br>DIGITAL.</div><div class="project-stamp">DESAIN<br>WEB</div></div>
-            <div class="project-meta"><h3>Situs Web Pribadi</h3><span>02 / Digital</span></div>
+            <div class="project-meta"><h3>Situs Web Pribadi</h3><span>03 / Digital</span></div>
             <p class="project-desc">Konsep situs web pribadi untuk memperkenalkan diri, menampilkan proyek, dan mendokumentasikan perjalanan belajar saya.</p>
             <div class="tags"><span>HTML</span><span>CSS</span><span>Desain</span></div>
           </article>
-          <article class="project-card reveal">
+          <article class="project-card reveal delay-1">
             <div class="project-art eco"><div class="project-word">ENERGI<br>MASA DEPAN.</div><div class="project-stamp">TAHAP<br>GAGASAN</div></div>
-            <div class="project-meta"><h3>Konsep Energi Terbarukan</h3><span>03 / Ekologi</span></div>
+            <div class="project-meta"><h3>Konsep Energi Terbarukan</h3><span>04 / Ekologi</span></div>
             <p class="project-desc">Kumpulan gagasan yang ingin dipelajari lebih lanjut: panel surya, pembangkit listrik tenaga air skala kecil, dan energi angin sebagai pilihan untuk mendukung keberlanjutan.</p>
             <div class="tags"><span>Ekologi</span><span>Energi Terbarukan</span><span>Minat Riset</span></div>
           </article>
@@ -573,7 +772,35 @@
       });
       heroVisual.addEventListener('mouseleave', () => heroVisual.style.transform = 'perspective(900px) rotateY(0) rotateX(0)');
     }
-    document.getElementById('year').textContent = new Date().getFullYear();
+
+
+    // Sorotan mengikuti pointer pada kartu agar UI terasa lebih interaktif.
+    const pointerCards = document.querySelectorAll('.interest-card, .energy-card');
+    if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      pointerCards.forEach(card => {
+        card.addEventListener('pointermove', event => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--spot-x', `${event.clientX - rect.left}px`);
+          card.style.setProperty('--spot-y', `${event.clientY - rect.top}px`);
+        });
+      });
+
+      // Efek kemiringan sangat tipis pada kartu proyek, hanya saat diarahkan.
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('pointermove', event => {
+          const rect = card.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - .5;
+          const y = (event.clientY - rect.top) / rect.height - .5;
+          const art = card.querySelector('.project-art');
+          art.style.transform = `perspective(950px) rotateX(${-y * 2.4}deg) rotateY(${x * 2.4}deg) translateY(-3px)`;
+        });
+        card.addEventListener('pointerleave', () => {
+          card.querySelector('.project-art').style.transform = '';
+        });
+      });
+    }
+
+        document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
